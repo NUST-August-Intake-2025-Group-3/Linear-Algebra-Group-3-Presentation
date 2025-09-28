@@ -1,0 +1,37 @@
+# Core framework
+Django>=5.0,<6.0
+
+# Database
+psycopg2-binary>=2.9
+
+# Math / Linear Algebra
+numpy>=1.26
+scipy>=1.14  # optional but useful for advanced linear algebra
+sympy>=1.13  # symbolic math (nice for demos & presentations)
+nltk>=3.8 # data source for the system
+
+# File & CV Processing
+Pillow>=10.0
+python-docx>=1.0
+PyPDF2>=3.0
+
+# Task Queues
+celery>=5.3
+redis>=5.0   # simple broker for Celery (use Redis on AWS Elasticache)
+
+# Environment & Config
+django-environ>=0.11.2
+
+# AWS & Storage
+boto3>=1.35
+django-storages>=1.14
+
+# Deployment
+gunicorn>=21.2
+
+# Static files (if not relying fully on S3)
+whitenoise>=6.6
+
+# API & Web Frameworks
+djangorestframework>=3.15
+drf-spectacular>=0.27
